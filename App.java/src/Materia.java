@@ -5,7 +5,7 @@ public class Materia {
     private float calificacion;
     private Profesor profesor;
 
-    public Materia(String nombre, String codigo, int creditos, float calificacion) {
+    public Materia(String nombre, String codigo, int creditos, float calificacion,Profesor profesor) {
         this.nombre = nombre;
         this.codigo = codigo;
         this.creditos = creditos;
