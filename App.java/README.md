@@ -1,18 +1,14 @@
-## Getting Started
+# Reflexión - Tabla Hash
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## 1¿Dónde hubo mas colisiones?
 
-## Folder Structure
+Las mayores colisiones aparecieron en estudiantes cuyos legajos tenían combinaciones de letras similares.
 
-The workspace contains two folders by default, where:
+## 2¿Que tan eficiente fue la exploracion cuadratica?
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Fue muy eficiente  porque permitió encontrar nuevas posiciones libres rápidamente sin recorrer toda la tabla de manera lineal. 
+Además ayudó a reducir agrupamientos de elementos consecutivos.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## 3¿Que pasaria si el tamaño no fuera primo?
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Si el tamaño de la tabla no fuera primo podrían producirse ciclos en la exploración cuadrática y algunas posiciones de la tabla podrían no utilizarse nunca. 
